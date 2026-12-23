@@ -4,7 +4,7 @@
 
 ## Quién es responsable
 
-La Reserva es el nombre comercial de [nombre o razón social], con domicilio en [domicilio]. Para consultas sobre privacidad, escribí a info@lareservabox.com.ar.
+El responsable del tratamiento de los datos de La Reserva es Emiliano Cayssials, con domicilio en [domicilio]. Para consultas sobre privacidad, escribí a info@lareservabox.com.ar.
 
 ## Qué datos usamos y para qué
 
