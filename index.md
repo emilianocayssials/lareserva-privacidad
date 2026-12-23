@@ -4,7 +4,7 @@
 
 ## Quién es responsable
 
-La Reserva es el nombre comercial de [nombre o razón social], con domicilio en [domicilio]. Para consultas sobre privacidad, escribí a [correo público].
+La Reserva es el nombre comercial de [nombre o razón social], con domicilio en [domicilio]. Para consultas sobre privacidad, escribí a info@lareservabox.com.ar.
 
 ## Qué datos usamos y para qué
 
@@ -26,7 +26,7 @@ Meta recibe y procesa el contenido para prestar los servicios de Facebook e Inst
 
 ## Cómo consultar, corregir o eliminar tus datos
 
-Escribí a [correo público] con el asunto «Privacidad». Indicá qué dato querés consultar, actualizar, corregir o eliminar y, si corresponde, incluí el enlace de la publicación relacionada. No envíes contraseñas ni claves de acceso.
+Escribí a info@lareservabox.com.ar con el asunto «Privacidad». Indicá qué dato querés consultar, actualizar, corregir o eliminar y, si corresponde, incluí el enlace de la publicación relacionada. No envíes contraseñas ni claves de acceso.
 
 Podemos pedirte la información mínima necesaria para verificar tu identidad. Atenderemos tu solicitud de acuerdo con la [Ley argentina 25.326](https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion) y las obligaciones de conservación aplicables. Podés presentar un reclamo ante la Agencia de Acceso a la Información Pública.
 
