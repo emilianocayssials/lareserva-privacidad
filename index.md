@@ -1,34 +1,30 @@
 # Política de privacidad de La Reserva Pauta
 
-> Borrador del 23 de diciembre de 2026. Pendiente de revisión antes de publicar.
+Última actualización del 23 de diciembre de 2026
 
-## Quién es responsable
+La Reserva Pauta es una aplicación de uso interno para gestionar la página de Facebook de La Reserva y la cuenta de Instagram @lareservabox. Esta política describe la conexión que usa La Reserva para consultar sus cuentas y publicar contenido. Las compras y las consultas comerciales por otros canales quedan fuera de su alcance.
 
-El responsable del tratamiento de los datos de La Reserva es Emiliano Cayssials. Para consultas sobre privacidad, escribí a info@lareservabox.com.ar.
+**Responsable del tratamiento:** Emiliano Cayssials, La Reserva. Para consultas de privacidad, escribí a [info@lareservabox.com.ar](mailto:info@lareservabox.com.ar).
 
-## Qué datos usamos y para qué
+## Qué información se usa y para qué
 
-La Reserva Pauta es una aplicación de uso interno para gestionar la página de Facebook de La Reserva y la cuenta de Instagram @lareservabox. Esta política se limita a esa aplicación.
+- **Cuentas y estadísticas.** La Reserva usa identificadores de las cuentas vinculadas, el número de seguidores y las publicaciones recientes para identificar cada perfil y revisar el rendimiento del contenido.
+- **Publicaciones.** Cuando el responsable confirma una publicación, la aplicación envía a Meta el texto y la imagen elegidos. Si el destino es Instagram, también se guarda una copia de la imagen como foto oculta en la página de Facebook. Los textos y las imágenes pueden incluir información sobre personas identificables.
+- **Autorización.** La conexión usa una credencial de Meta que se guarda en el administrador de credenciales del equipo de La Reserva. Si se revoca, dejan de funcionar las operaciones que requieren ese acceso.
 
-- Usamos los nombres e identificadores de las cuentas vinculadas para seleccionar la cuenta correcta.
-- Consultamos publicaciones, cantidad de seguidores y estadísticas de rendimiento para evaluar el alcance del contenido.
-- Para publicar contenido autorizado por La Reserva, enviamos a Meta la imagen y el texto elegidos. Al publicar en Instagram, la imagen también se guarda como foto oculta en la página de Facebook.
+Las funciones descritas no consultan mensajes privados ni fichas de clientes, no responden comentarios y no administran anuncios.
 
-La conexión requiere autorización de Meta. Si se retira, la aplicación deja de poder realizar las operaciones que dependan de ese permiso. Retirar el acceso no elimina por sí solo las publicaciones anteriores.
+## Acceso y conservación
 
-[Confirmar si la aplicación también procesa datos de anuncios o de personas que interactúan con las cuentas y detallar sus usos.]
+El responsable de La Reserva utiliza la conexión. Meta procesa los datos necesarios para prestar los servicios de Facebook e Instagram. Las publicaciones son visibles para la audiencia definida en cada red. Revocar el acceso de la aplicación no elimina el contenido ya publicado. Podés consultar la [política de privacidad de Meta](https://www.facebook.com/privacy/policy/) para conocer cómo trata los datos, incluso en otros países.
 
-## Quién tiene acceso y cuánto tiempo se guardan los datos
+La Reserva conserva los datos personales solo mientras sean necesarios para las finalidades indicadas o para cumplir obligaciones legales. Cuando dejan de ser necesarios, corresponde eliminarlos. Las solicitudes de privacidad se usan para verificar la identidad de quien escribe, atender el pedido y dejar constancia de su resolución.
 
-Meta recibe y procesa el contenido para prestar los servicios de Facebook e Instagram. El público de cada publicación puede ver el contenido publicado según la configuración de la red correspondiente.
+## Cómo pedir acceso, corrección o eliminación
 
-[Completar quién más accede a los datos, qué información se conserva fuera de Meta, dónde se guarda, durante cuánto tiempo, cómo se elimina y si hay transferencias internacionales.]
+Escribí a [info@lareservabox.com.ar](mailto:info@lareservabox.com.ar) con el asunto «Privacidad». Indicá qué querés consultar, actualizar, corregir o eliminar. Si el pedido se refiere a una publicación, incluí el enlace para que podamos localizarla y revisar las copias asociadas. No envíes contraseñas ni claves de acceso.
 
-## Cómo consultar, corregir o eliminar tus datos
-
-Escribí a info@lareservabox.com.ar con el asunto «Privacidad». Indicá qué dato querés consultar, actualizar, corregir o eliminar y, si corresponde, incluí el enlace de la publicación relacionada. No envíes contraseñas ni claves de acceso.
-
-Podemos pedirte la información mínima necesaria para verificar tu identidad. Atenderemos tu solicitud de acuerdo con la [Ley argentina 25.326](https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion) y las obligaciones de conservación aplicables. Podés presentar un reclamo ante la Agencia de Acceso a la Información Pública.
+Podemos solicitar los datos mínimos para verificar tu identidad. Te responderemos por correo con el resultado de la solicitud o el motivo que impida atenderla. Podés consultar la [Ley 25.326 de Protección de los Datos Personales](https://www.argentina.gob.ar/normativa/nacional/ley-25326-64790/actualizacion) y presentar un reclamo ante la [Agencia de Acceso a la Información Pública](https://www.argentina.gob.ar/aaip).
 
 ---
 
